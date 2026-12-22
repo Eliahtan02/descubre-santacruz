@@ -1,0 +1,7 @@
+:root {
+  --lima: #B3C766; --bosque: #204A1D; --oliva: #82984A; --ocre: #C99845;
+  --terracota: #873B0B; --gris: #CFD6D3; --calido: #F2F0E7;
+  --fuente-titulo: 'Titulo PDF', 'Young Serif', Georgia, serif;
+  --fuente-texto: 'Texto PDF', 'Rubik Variable', system-ui, sans-serif;
+  --margen: clamp(1rem, 4vw, 3rem);
+}

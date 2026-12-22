@@ -1,0 +1,13 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--gris); color: var(--bosque); font: 1rem/1.6 var(--fuente-texto); overflow-wrap: break-word; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3 { font-family: var(--fuente-titulo); font-weight: 400; line-height: 1.1; text-transform: uppercase; margin: 0 0 1rem; }
+h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+h2 { font-size: clamp(1.6rem, 4vw, 2.5rem); }
+:focus-visible { outline: 3px solid var(--terracota); outline-offset: 3px; }
+.seccion { min-height: 60vh; padding: 4rem var(--margen); text-align: center; }
+.tono-gris { background: var(--gris); color: var(--bosque); }
+.tono-calido { background: var(--calido); color: var(--bosque); }
+.tono-bosque { background: var(--bosque); color: var(--calido); }
+.tono-terracota { background: var(--terracota); color: var(--calido); }
+.tono-oliva { background: var(--oliva); color: #10280e; }

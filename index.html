@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Descubre Santa Cruz</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&family=Young+Serif&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+  <header id="header" class="header"></header>
+  <main>
+    <section class="banner">
+      <h1 class="oculto">Descubre Santa Cruz</h1>
+      <picture><source media="(max-width: 700px)" srcset="img/banner-inicio-movil.jpg"><img src="img/banner-inicio.jpg" alt=""></picture>
+      <span class="titulo-movil" aria-hidden="true">Santa Cruz</span>
+      <div class="rejilla tres"><a class="acceso" href="eventos.html"><div class="hueco" data-foto="acceso-arte">Imagen pendiente</div><strong>Arte y cultura</strong></a><a class="acceso" href="mapa-y-servicios.html#restaurantes"><div class="hueco" data-foto="acceso-comida">Imagen pendiente</div><strong>Comida y bebidas</strong></a><a class="acceso" href="mapa-y-servicios.html"><div class="hueco" data-foto="acceso-viaje">Imagen pendiente</div><strong>Planifica tu viaje</strong></a></div>
+    </section>
+    <section class="banda tono-bosque">
+      <div class="hueco" data-foto="inicio-eventos">Imagen pendiente</div>
+      <div><h2>Calendario de eventos</h2><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.</p><a class="boton boton--lima" href="eventos.html">Más información</a></div>
+    </section>
+    <section class="banda tono-terracota banda--inversa">
+      <div class="hueco" data-foto="inicio-gastronomia">Imagen pendiente</div>
+      <div><h2>Gastronomía</h2><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.</p><a class="boton boton--ocre" href="atractivos.html?categoria=gastronomia">Más información</a></div>
+    </section>
+    <section class="banda tono-oliva">
+      <div class="hueco" data-foto="inicio-naturaleza">Imagen pendiente</div>
+      <div><h2>Atractivos naturales</h2><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.</p><a class="boton boton--bosque" href="atractivos.html?categoria=aventura">Más información</a></div>
+    </section>
+    <section class="seccion"><h2>Mapa y servicios</h2><div class="mapa" id="mapa"></div><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat.</p><a class="boton boton--oliva" href="mapa-y-servicios.html">Más información</a></section>
+    <section class="seccion destacados"><h2>No te lo puedes perder</h2><a class="destacado" href="https://www.google.com/maps/search/?api=1&amp;query=Jard%C3%ADn%20Bot%C3%A1nico%2C%20Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia" target="_blank" rel="noopener" title="Ver en Google Maps" style="background-image: linear-gradient(rgb(32 74 29 / .7), rgb(32 74 29 / .7)), url(img/jardin-botanico.jpg)">Jardín Botánico</a><a class="destacado" href="https://www.google.com/maps/search/?api=1&amp;query=Manzana%201%20Espacio%20de%20Arte%2C%20Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia" target="_blank" rel="noopener" title="Ver en Google Maps" style="background-image: linear-gradient(rgb(32 74 29 / .7), rgb(32 74 29 / .7)), url(img/manzana-uno.jpg)">Manzana 1 Espacio de Arte</a><a class="destacado" href="https://www.google.com/maps/search/?api=1&amp;query=Paseo%20Artesanal%20La%20Recova%2C%20Santa%20Cruz%20de%20la%20Sierra%2C%20Bolivia" target="_blank" rel="noopener" title="Ver en Google Maps" style="background-image: linear-gradient(rgb(32 74 29 / .7), rgb(32 74 29 / .7)), url(img/la-recova.jpg)">La Recova - paseo artesanal</a></section>
+    <section class="seccion"><h2>Para el recorrido</h2><div class="rejilla tres"><article><img class="recorrido" src="img/iconos/bus-verde.png" alt=""><h3>Transporte</h3><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh.</p><a class="boton boton--oliva" href="mapa-y-servicios.html#transporte">Ver más</a></article><article><img class="recorrido" src="img/iconos/hotel.png" alt=""><h3>Hospedaje</h3><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh.</p><a class="boton boton--oliva" href="mapa-y-servicios.html#hospedaje">Ver más</a></article><article><img class="recorrido" src="img/iconos/comida.png" alt=""><h3>Comida</h3><p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh.</p><a class="boton boton--oliva" href="mapa-y-servicios.html#restaurantes">Ver más</a></article></div></section>
+  </main>
+  <footer id="footer" class="footer"></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/header.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/contenido.js"></script>
+  <script src="js/enlaces.js"></script>
+  <script src="js/tarjetas.js"></script>
+  <script src="js/filtros.js"></script>
+  <script src="js/mapa.js"></script>
+  <script>header(); footer()</script>
+  <script src="js/paginas/index.js"></script>
+  <script src="js/fotos.js"></script>
+</body>
+</html>

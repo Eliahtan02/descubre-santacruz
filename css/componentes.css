@@ -1,0 +1,165 @@
+.header { position: sticky; top: 0; z-index: 1100; display: flex; justify-content: space-between; align-items: center; padding: .75rem var(--margen); background: var(--gris); }
+.header__logo { width: 9rem; }
+.header__menu { display: none; width: 44px; height: 44px; border: 0; background: none; color: var(--bosque); font-size: 1.8rem; }
+.nav { display: flex; gap: 2rem; }
+.nav a { color: var(--bosque); font-weight: 700; text-transform: uppercase; text-decoration: none; font-size: .85rem; }
+.nav a[aria-current] { color: var(--terracota); }
+.nav a:first-child { display: none; }
+.footer { display: grid; justify-items: center; align-content: start; min-height: 18rem; padding-top: 3rem; background: linear-gradient(var(--bosque) 45%, rgb(32 74 29 / .6)), url(../img/hero-catedral.jpg) bottom / cover; }
+.footer img { width: 12rem; }
+.boton { display: inline-block; min-height: 44px; padding: .75rem 1.5rem; border: 0; border-radius: .75rem; font: 700 .85rem var(--fuente-texto); text-transform: uppercase; text-decoration: none; cursor: pointer; }
+.boton--bosque { background: var(--bosque); color: var(--calido); }
+.boton--oliva { background: var(--oliva); color: #10280e; }
+.boton--ocre { background: var(--ocre); color: #3d1b05; }
+.boton--lima { background: var(--lima); color: #10280e; }
+.boton[aria-pressed="true"] { background: var(--terracota); color: var(--calido); }
+.tono-ocre { background: var(--ocre); color: #3d1b05; }
+.tono-lima { background: var(--lima); color: #10280e; }
+.portada { display: grid; place-content: center; min-height: 18rem; padding: 3rem var(--margen); background-position: center; background-size: cover; color: var(--calido); text-align: center; }
+.portada--inicio { min-height: 38rem; }
+.rejilla { display: grid; gap: 1.5rem; max-width: 62rem; margin: 1.5rem auto; text-align: center; }
+.dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.tres { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ancho { grid-column: 1 / -1; text-align: left; }
+.acceso, .tarjeta { padding: 1rem; border-radius: 1.25rem; }
+.acceso { background: var(--ocre); color: #3d1b05; text-decoration: none; text-transform: uppercase; font-family: var(--fuente-titulo); }
+.hueco { display: grid; place-content: center; min-height: 10rem; border-radius: .75rem; background: #fff; color: #555; font: .85rem var(--fuente-texto); }
+.banda { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; padding: 3rem max(var(--margen), calc(50% - 30rem)); }
+.banda--inversa .hueco { order: 2; }
+.banda .hueco { min-height: 16rem; }
+.mapa { height: clamp(18rem, 45vw, 26rem); max-width: 62rem; margin: 1.5rem auto; border-radius: 1.5rem; z-index: 0; }
+.destacado { display: grid; place-content: center; min-height: 7rem; max-width: 50rem; margin: 1rem auto; padding: 1rem; border-radius: 1.5rem; background-position: center; background-size: cover; color: var(--calido); font-weight: 700; text-transform: uppercase; text-decoration: none; }
+.filtros { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; }
+.servicio { display: grid; grid-template-columns: 2fr 3fr; gap: 1rem; padding: 1rem; background: var(--calido); text-align: left; }
+.bloque { max-width: 55rem; margin: 2rem auto; padding: 1.5rem; border-radius: 1rem; }
+.bloque__texto { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+.bloque .hueco:only-child, .bloque .rejilla .hueco { min-height: 6rem; }
+.una { grid-template-columns: 1fr; }
+section[id] { scroll-margin-top: 5rem; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.header__menu span { display: block; width: 28px; height: 2px; margin: 6px auto; background: var(--bosque); }
+.portada--foto { display: block; padding: 0; min-height: 0; background: var(--bosque); }
+.portada--foto img { width: 100%; }
+.app-logo, .recorrido { width: 4.5rem; margin: 0 auto .75rem; }
+.icono { width: 1.5rem; flex: none; }
+.dato { text-align: left; font-size: .85rem; margin: .5rem 0; }
+.fila { display: flex; align-items: center; gap: .5rem; }
+.evento { text-align: left; }
+.evento h3 { font-size: 1rem; margin-top: .75rem; }
+.filtros .boton { font-family: var(--fuente-titulo); }
+#filtros .boton[data-clave="museos"] { background: var(--ocre); }
+#filtros .boton[data-clave="aventura"] { background: var(--bosque); color: var(--lima); }
+#filtros .boton[data-clave="area"] { background: var(--oliva); color: #10280e; }
+#filtros .boton[data-clave="gastronomia"] { background: var(--terracota); color: var(--calido); }
+#filtros .boton[aria-pressed="true"] { outline: 3px solid var(--bosque); outline-offset: 2px; }
+.tono-bosque #filtros .boton { background: var(--gris); color: var(--bosque); }
+.tono-bosque #filtros .boton[aria-pressed="true"] { outline-color: var(--lima); }
+.tono-bosque h2.ancho { font: 700 1.2rem var(--fuente-texto); color: var(--lima); justify-self: start; border-bottom: 2px solid; }
+.mapa-portada { background: var(--oliva); padding: 1.5rem var(--margen) 0; }
+.mapa-portada .mapa { margin-block: 0; }
+.intro { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 1.5rem max(var(--margen), calc(50% - 31rem)); }
+#transporte, #hospedaje, #restaurantes, #clinicas { min-height: 0; padding-block: 2rem; }
+[data-lista="transporte"] { background: var(--lima); border-radius: .75rem; padding: 1.25rem; }
+[data-lista]:not([data-lista="transporte"]) { background: var(--calido); gap: 0; padding: .5rem; }
+.servicio { grid-template-columns: 2fr 3fr; grid-template-areas: "f t" "f h" "f p"; column-gap: 1rem; align-content: start; }
+.servicio .hueco { grid-area: f; }
+.servicio h3 { grid-area: t; margin: 0; font: 700 1.1rem var(--fuente-texto); }
+.horario { grid-area: h; margin: .5rem 0; font-size: .85rem; }
+.precio { grid-area: p; display: grid; grid-template-columns: 1fr 1fr; border: 2px solid var(--oliva); border-radius: .75rem; font-size: .8rem; }
+.precio p { margin: 0; padding: .4rem .75rem; }
+.precio p + p { border-left: 2px solid var(--oliva); }
+.destacado:nth-of-type(2) { background-color: var(--terracota); }
+.destacados .destacado:nth-of-type(2) { box-shadow: inset 0 0 0 10rem rgb(135 59 11 / .45); }
+.destacados .destacado:nth-of-type(3) { box-shadow: inset 0 0 0 10rem rgb(179 195 102 / .5); }
+
+/* Diseño final */
+.hueco { font-size: 0; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M15 12L85 88M85 12L15 88' stroke='%23222' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.banner { background: var(--bosque); padding-bottom: 6%; }
+.banner picture img { width: 100%; }
+.banner .rejilla { position: relative; width: 72%; margin: -16% auto 0; }
+.acceso { font-size: clamp(1rem, 1.8vw, 1.5rem); }
+.acceso .hueco { aspect-ratio: 1; min-height: 0; margin-bottom: .75rem; }
+.banda { text-align: left; }
+.banda .hueco { aspect-ratio: 1; width: 100%; max-width: 24rem; justify-self: center; }
+.banda .boton { min-width: 14rem; text-align: center; }
+.banda--inversa { text-align: right; }
+.tono-bosque.banda, .bloque.tono-bosque, .tarjeta.tono-bosque { color: var(--lima); }
+.tono-terracota.banda, .bloque.tono-terracota { color: var(--ocre); }
+.tarjeta.tono-terracota h3 { color: var(--ocre); }
+.tarjeta.tono-ocre h3 { color: var(--terracota); }
+.tarjeta.tono-ocre { color: var(--calido); }
+.rejilla, .mapa { max-width: 58rem; }
+.mapa { border: 2px solid var(--bosque); }
+.destacado { max-width: 58rem; min-height: 11rem; margin-block: 1.5rem; border-radius: 2.5rem; font-size: 1.25rem; }
+.destacados .destacado:nth-of-type(3) { color: var(--bosque); }
+#filtros + #lista { margin-top: 2rem; }
+.seccion #filtros:has([data-clave="museos"]) { display: grid; grid-template-columns: 1fr 1fr; max-width: 34rem; margin-inline: auto; }
+#filtros .boton { font-size: 1.05rem; min-width: 12rem; border-radius: 1rem; }
+.tono-bosque #filtros { gap: 3rem; }
+.tono-bosque #filtros .boton { border-radius: 2rem; }
+.tarjeta:not(.evento) { padding: 1.25rem; }
+.tarjeta > p:not(.dato) { font-size: .85rem; text-align: left; }
+.tarjeta .hueco { aspect-ratio: 4 / 3; }
+.bloque { max-width: 60rem; padding: 2rem; }
+.bloque__texto { grid-template-columns: 2fr 3fr; align-items: center; text-align: left; }
+.bloque__texto > .hueco { aspect-ratio: 1; }
+.footer { min-height: 22rem; }
+@media (max-width: 860px) {
+  .header__menu { display: block; }
+  .nav { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; padding: 0 var(--margen) 1rem; background: var(--gris); max-height: 75vh; overflow-y: auto; }
+  .nav--abierto { display: flex; }
+  .nav a, .nav a:first-child { display: block; padding: .9rem 0; }
+}
+@media (max-width: 700px) {
+  .dos, .tres, .intro, .banda { grid-template-columns: minmax(0, 1fr); }
+  .rejilla { max-width: 18rem; }
+  .portada--inicio { padding-top: 16rem; background-position: 62% top !important; background-size: auto 34rem !important; background-repeat: no-repeat; background-color: var(--bosque); }
+  .acceso { width: 75%; margin-inline: auto; }
+  .acceso .hueco { aspect-ratio: 1; min-height: 0; }
+  .banda { justify-items: center; text-align: center; gap: 0; padding-inline: 2rem; }
+  .banda > div:not(.hueco) { display: contents; }
+  .banda h2 { order: -1; }
+  .banda .hueco { order: 0; width: 100%; max-width: 18rem; margin-bottom: 1rem; }
+  .destacado { width: 60%; min-height: 8rem; }
+  .filtros { flex-direction: column; width: 14rem; margin-inline: auto; }
+  .filtros .boton { border-radius: 2rem; }
+  .mapa-portada { padding: 0; }
+  .mapa-portada .mapa { height: 30rem; border-radius: 0; }
+  .intro { gap: 0; }
+  #hospedaje, #restaurantes, #clinicas { background: var(--calido); }
+  #transporte .rejilla { max-width: 20rem; }
+  [data-lista]:not([data-lista="transporte"]) { max-width: 20rem; }
+  .servicio { grid-template-columns: minmax(0, 1fr); grid-template-areas: "t" "f" "h" "p"; }
+  .servicio h3 { text-align: center; margin-bottom: .75rem; }
+  .sobre { padding-inline: 0; padding-bottom: 0; }
+  .bloque { display: flex; flex-direction: column; gap: 1rem; margin: 2rem 0 0; border-radius: 0; padding: 2rem 1.25rem; }
+  .bloque + .bloque { margin-top: 0; }
+  .bloque__texto, .bloque__texto > div:not(.hueco) { display: contents; }
+  .bloque h2 { order: -3; }
+  .bloque__texto > .hueco { order: -2; min-height: 18rem; }
+  .bloque .rejilla { order: -1; grid-template-columns: 1fr; width: 100%; margin: 0; }
+  .bloque p { text-align: left; }
+}
+
+@media (max-width: 700px) {
+  .banner { padding-bottom: 2rem; }
+  .banner .rejilla { width: 100%; max-width: none; margin-top: -38%; gap: 1.5rem; }
+  .acceso { width: 62%; }
+  .banda, .banda--inversa { text-align: center; }
+  .banda .hueco { justify-self: center; }
+  .seccion #filtros:has([data-clave="museos"]) { display: flex; width: 16rem; }
+  .tono-bosque #filtros { gap: .75rem; }
+  .destacado { min-height: 9rem; border-radius: 2rem; font-size: 1rem; }
+  .bloque { padding: 2rem 1.25rem; }
+  .bloque__texto > .hueco { aspect-ratio: auto; }
+}
+.titulo-movil { display: none; }
+@media (max-width: 700px) {
+  .banner { position: relative; }
+  /* Completa el título: la imagen móvil solo trae «DESCUBRE». */
+  .titulo-movil { display: block; position: absolute; top: 181vw; width: 100%; text-align: center; white-space: nowrap; font: 12.5vw/1 var(--fuente-titulo); text-transform: uppercase; color: var(--gris); }
+  .bloque .rejilla { max-width: none; }
+}
+.hueco.con-foto { background-size: cover; background-position: center; }
+.lugar { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.lugar:hover { text-decoration-thickness: 3px; }

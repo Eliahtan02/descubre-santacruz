@@ -1,0 +1,59 @@
+﻿Guarda cada foto en esta carpeta con estos nombres (.jpg, .jpeg, .png o .webp).
+
+INICIO, tarjetas de la portada
+  acceso-arte.jpg
+  acceso-comida.jpg
+  acceso-viaje.jpg
+
+INICIO, secciones
+  inicio-eventos.jpg
+  inicio-gastronomia.jpg
+  inicio-naturaleza.jpg
+
+ATRACTIVOS
+  museo-altillo-beni.jpg
+  jardin-botanico.jpg
+  biocentro-guembe.jpg
+  mercado-nuevo.jpg
+  parque-urbano-central.jpg
+  casa-cultural-melchor-pinto.jpg
+  carmencita-casa-cultural.jpg
+  curichi-la-madre.jpg
+  manzana-1-espacio-de-arte.jpg
+  parque-el-arenal.jpg
+  la-recova-paseo-artesanal.jpg
+  parque-amboro.jpg
+
+HOSPEDAJE, RESTAURANTES Y CLINICAS
+  hotel-los-tajibos.jpg
+  ibis.jpg
+  hotel-cortez.jpg
+  casa-del-camba.jpg
+  el-aljibe.jpg
+  botanica-restaurant.jpg
+  clinica-foianini.jpg
+  clinica-bilbao.jpg
+
+EVENTOS
+  evento-arte-1.jpg
+  evento-arte-2.jpg
+  evento-arte-3.jpg
+  evento-arte-4.jpg
+  evento-arte-5.jpg
+  evento-arte-6.jpg
+  evento-teatro-1.jpg
+  evento-teatro-2.jpg
+  evento-teatro-3.jpg
+  evento-teatro-4.jpg
+  evento-recorridos-1.jpg
+  evento-recorridos-2.jpg
+
+SOBRE SANTA CRUZ (el -1 es la imagen grande)
+  panorama-1.jpg
+  panorama-2.jpg
+  historia-1.jpg
+  historia-2.jpg
+  historia-3.jpg
+  turismo-1.jpg
+  turismo-2.jpg
+  turismo-3.jpg

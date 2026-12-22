@@ -1,0 +1,19 @@
+/* Copia los archivos en fonts con estos mismos nombres. */
+@font-face {
+  font-family: 'Titulo PDF';
+  src: local('OhnoBlazeface-12Point'), local('Ohno Blazeface 12 Point'),
+    url('../fonts/OhnoBlazeface-12Point.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Texto PDF';
+  src: local('D-DIN'), url('../fonts/D-DIN.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Texto PDF';
+  src: local('D-DIN Bold'), local('D-DIN-Bold'), url('../fonts/D-DIN-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-display: swap;
+}

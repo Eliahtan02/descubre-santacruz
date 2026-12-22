@@ -1,0 +1,5 @@
+const lista = (id) => document.querySelector(`[data-lista="${id}"]`)
+lista('transporte').classList.add('tres')
+lista('transporte').innerHTML = transportes.map(transporte).join('')
+for (const [id, nombres] of Object.entries(servicios)) lista(id).innerHTML = nombres.map(servicio).join('')
+mapa()
