@@ -4,3 +4,7 @@ filtros(opciones, opciones.some(([c]) => c === pedida) ? pedida : 'todos', (clav
   document.querySelector('#lista').innerHTML = atractivos
     .filter(([, c]) => clave === 'todos' || c === clave).map(turistica).join('')
 })
+
+// Al llegar desde "No te lo puedes perder", baja hasta la tarjeta indicada
+const tarjeta = location.hash && document.getElementById(location.hash.slice(1))
+if (tarjeta) addEventListener('load', () => tarjeta.scrollIntoView())
