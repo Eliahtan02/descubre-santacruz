@@ -7,7 +7,7 @@ const slug = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 const foto = (nombre) => hueco.replace('class="hueco"', `class="hueco" data-foto="${nombre}"`)
 const turistica = ([nombre, categoria, info = {}]) => {
 const [t, c] = categorias[categoria]
-  return `<article class="tarjeta tono-${t}"><h3>${enMaps(nombre)}</h3>${foto(slug(nombre))}
+  return `<article id="${slug(nombre)}" class="tarjeta tono-${t}"><h3>${enMaps(nombre)}</h3>${foto(slug(nombre))}
   <p>${info.texto || 'Descripción pendiente.'}</p>
   <p class="dato"><b>Horarios</b><br>${info.horario || 'Por confirmar'}</p>
   <p class="dato fila">${icono('pin-' + c)}${info.direccion || 'Dirección por confirmar'}</p>
@@ -30,3 +30,4 @@ const servicio = (item) => {
 }
 const transporte = ([nombre, texto]) => `<article><img class="app-logo" src="img/${nombre.toLowerCase()}.png" alt="">
   <h3>${nombre}</h3><p>${texto}</p></article>`
+
