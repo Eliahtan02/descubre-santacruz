@@ -163,3 +163,4 @@ section[id] { scroll-margin-top: 5rem; }
 .hueco.con-foto { background-size: cover; background-position: center; }
 .lugar { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .lugar:hover { text-decoration-thickness: 3px; }
+#lista .tarjeta { scroll-margin-top: 6rem; }
